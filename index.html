@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volkswagen | Avtomobili</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071426;--blue:#1474d4;--ink:#122033;--muted:#6d7d90;--line:#e4eaf1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#f4f7fb}
+nav{height:74px;background:#061326;color:white;display:flex;align-items:center;justify-content:space-between;padding:0 max(calc((100% - 1160px)/2),24px);gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font:700 19px "Space Grotesk";letter-spacing:.03em}.brandmark{width:39px;height:39px;border:1px solid #6aa9e7;border-radius:50%;display:grid;place-items:center;color:#8ecaff;font-size:13px;font-weight:700}
+.navlinks{display:flex;gap:28px;font-size:13px;color:#c5d5e8}.navlinks a{color:inherit;text-decoration:none}.navlinks a:hover{color:white}
+.hero{background:radial-gradient(ellipse at 75% 30%,#174b7d 0,transparent 42%),linear-gradient(115deg,#061326,#102b4b);color:white;overflow:hidden}
+.hero-inner{max-width:1160px;margin:auto;padding:55px 24px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:24px;min-height:390px}
+.eyebrow{color:#8ecaff;text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:700}.hero h1{font:700 clamp(38px,5vw,62px)/1.02 "Space Grotesk";letter-spacing:-.05em;margin:16px 0}.hero p{color:#c1d1e4;line-height:1.75;max-width:500px;font-size:15px}.hero-actions{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}
+.btn{display:inline-flex;padding:12px 18px;border-radius:8px;background:var(--blue);color:white;text-decoration:none;font-weight:700;font-size:13px;border:1px solid var(--blue);cursor:pointer}.btn.outline{background:transparent;border-color:#6484a5;color:#e5f2ff}
+.hero-logo{height:280px;display:grid;place-items:center}.hero-logo svg{width:100%;height:100%;max-width:390px}
+.wrap{max-width:1160px;margin:auto;padding:0 24px}.section{padding:52px 0}.section-title{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.section-title h2{font:700 29px "Space Grotesk";margin:0 0 7px;letter-spacing:-.03em}.section-title p{margin:0;color:var(--muted);font-size:14px}
+.cars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.car{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 8px 26px #152b4510}.car-photo{height:190px;background:#dce7f1;overflow:hidden}.car-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.car:hover .car-photo img{transform:scale(1.045)}.car-body{padding:18px}.car-top{display:flex;justify-content:space-between;gap:10px;align-items:start}.car h3{font:700 19px "Space Grotesk";margin:0}.year{font-size:11px;background:#eef5fc;color:#2769a7;padding:5px 8px;border-radius:20px}.spec{font-size:12px;color:var(--muted);margin:10px 0 17px}.price-row{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px}.price{font:700 19px "Space Grotesk"}.details{font-size:12px;color:#176fc3;font-weight:700;text-decoration:none}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{background:white;border:1px solid var(--line);border-radius:15px;padding:24px}.panel h3{font:700 18px "Space Grotesk";margin:0 0 12px}.panel p{font-size:13px;color:var(--muted);line-height:1.75;margin:0}.panel code{background:#edf4fb;padding:2px 5px;border-radius:4px;color:#176fc3}
+.canvas-wrap{background:radial-gradient(ellipse,#244c72,#0b1c31 72%);border-radius:14px;min-height:270px;display:grid;place-items:center;padding:12px;margin-top:14px}.canvas-wrap canvas{width:100%;max-width:450px;height:auto;display:block}
+.animation-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}.small{font-size:12px;color:var(--muted)}button{border:0}
+footer{background:#061326;color:#9eb2c9;padding:27px 24px;font-size:12px;text-align:center}.tag{font-size:10px;color:#2a78bd;text-transform:uppercase;letter-spacing:.13em;font-weight:700}
+@media(max-width:800px){.hero-inner{grid-template-columns:1fr;padding-top:45px}.hero-logo{height:220px}.cars{grid-template-columns:1fr 1fr}.navlinks{gap:12px}}@media(max-width:560px){.cars,.about-grid{grid-template-columns:1fr}.navlinks{display:none}.section{padding:38px 0}}
+</style></head>
+<body>
+<nav><div class="brand"><span class="brandmark">VW</span> VOLKSWAGEN</div><div class="navlinks"><a href="#vozila">Vozila</a><a href="#o-projektu">O projektu</a><a href="#risanje">Animacija logotipa</a></div></nav>
+<section class="hero"><div class="hero-inner"><div><div class="eyebrow">Dobrodošli v svetu Volkswagen</div><h1>Vožnja, ki<br>navdihuje.</h1><p>Odkrijte izbrano ponudbo vozil Volkswagen. Združujemo prepoznaven dizajn, udobje in tehnologijo za vsakodnevne poti.</p><div class="hero-actions"><a class="btn" href="#vozila">Oglej si vozila</a><a class="btn outline" href="#risanje">Poglej animacijo logotipa</a></div></div>
+<div class="hero-logo"><svg viewBox="370 190 340 360" role="img" aria-label="Volkswagen znak"><path d="M 447.23,245.59 C 448.39,245.59 458.80,236.82 459.40,236.82 459.99,236.82 476.01,226.93 476.81,226.73 477.60,226.53 495.60,218.42 496.39,218.42 497.18,218.42 518.16,212.68 519.54,212.68 520.93,212.68 559.11,212.29 559.50,212.29 559.90,212.29 582.06,218.22 583.05,218.02 584.04,217.83 613.32,231.68 613.52,231.68 613.71,231.68 638.25,250.87 638.84,251.06 639.43,251.26 656.45,272.23 657.04,272.23 657.64,272.23 675.18,312.84 675.97,312.84 676.76,312.84 680.45,349.44 680.45,349.70 680.45,349.97 676.23,389.47 676.23,389.47 676.23,389.47 663.59,419.75 663.59,419.75 663.59,419.75 648.06,443.19 648.06,443.19 648.06,443.19 631.73,459.25 631.73,459.51 631.73,459.78 593.55,483.21 593.29,483.21 593.02,483.21 566.16,490.59 565.64,490.85 565.11,491.11 549.57,493.22 548.78,493.22 547.99,493.22 526.93,493.22 526.14,492.96 525.35,492.69 500.86,488.48 498.49,487.69 496.12,486.90 477.16,477.68 476.63,477.42 476.10,477.16 451.09,461.36 450.56,460.57 450.03,459.78 435.29,444.50 434.50,444.50 433.71,444.50 417.91,422.12 417.91,422.12 417.91,422.12 407.11,396.31 407.11,395.79 407.11,395.26 400.53,369.98 400.53,369.72 400.53,369.45 400.26,335.22 400.26,335.22 400.26,335.22 409.74,299.14 409.74,299.14 409.74,299.14 430.81,264.91 430.81,264.65 430.38,264.10 444.31,247.67 445.29,248.32M 434.76,284.13 C 431.99,282.09 472.44,238.52 478.21,242.79M 526.66,345.23 C 526.02,344.61 480.58,243.84 480.58,243.84M 528.24,346.28 C 527.98,346.28 555.63,346.81 555.63,346.28 555.63,345.75 601.45,242.53 601.45,242.53 601.45,242.53 616.20,251.48 616.72,251.74 617.25,252.01 633.57,267.54 633.84,267.54 634.10,267.54 645.69,283.34 645.95,283.34 646.21,283.34 628.05,321.00 628.05,321.00 628.05,321.00 580.91,414.75 580.91,414.75 580.91,414.75 553.52,356.55 553.52,356.55 553.52,356.55 527.19,356.55 527.19,356.55M 525.61,358.13 C 525.61,358.13 500.86,414.48 500.86,414.48 495.44,414.51 435.02,286.24 435.02,286.24M 500.86,232.52 C 502.10,229.92 532.44,224.64 536.14,225.67 536.64,223.91 580.99,230.39 580.12,232.52M 540.36,322.58 C 541.47,322.11 581.13,234.69 580.65,234.89M 500.33,234.89 C 500.33,234.89 538.48,320.81 538.78,320.74 539.04,320.74 500.33,234.89 500.33,234.89 Z M 422.12,309.94 C 422.12,310.47 497.43,460.30 497.43,460.30 497.43,460.30 501.91,461.62 502.17,461.62 502.44,461.62 540.36,379.99 540.36,379.72 540.36,379.46 576.43,459.78 576.96,459.78 577.49,459.78 583.54,460.04 583.54,460.04 583.54,460.04 658.85,310.47 658.85,310.47 658.85,310.47 662.80,322.84 663.07,322.84 663.33,322.84 665.96,336.01 665.96,336.80 665.96,337.59 666.75,359.18 666.75,359.18 666.75,359.18 665.17,374.72 664.91,375.25 664.65,375.77 657.54,402.63 657.54,402.63 657.54,402.63 644.63,424.23 644.63,424.23 644.63,424.23 628.31,442.92 628.31,442.92 628.31,442.92 613.30,455.30 613.04,455.30 612.77,455.30 596.45,465.57 596.45,465.57 596.45,465.57 572.22,475.05 571.96,475.05 571.69,475.05 551.15,478.47 550.89,478.47 550.63,478.47 525.35,477.95 525.08,477.95 524.82,477.95 499.28,472.15 499.28,472.15 499.28,472.15 475.58,460.83 475.58,460.83 475.58,460.83 451.61,441.34 451.61,441.34 451.61,441.34 436.60,424.75 436.60,424.75 436.60,424.75 424.49,403.42 424.23,402.63 423.96,401.84 416.06,375.77 416.06,375.77 416.06,375.77 413.17,344.44 413.96,343.65 413.45,341.99 418.14,312.37 420.01,313.63" fill="none" stroke="#e8f4ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></section>
+<main>
+<section class="section wrap" id="vozila"><div class="section-title"><div><div class="tag">Naša ponudba</div><h2>Izbrana vozila</h2><p>Fotografije Volkswagen vozil iz uradnih predstavitvenih galerij.</p></div><span class="tag">Volkswagen selection</span></div>
+<div class="cars">
+<article class="car"><div class="car-photo"><img src="https://assets.volkswagen.com/is/image/volkswagenag/new_cars-troc_active-range-16_9-2500x1406?Zml0PWNyb3AsMSZmbXQ9cG5nJndpZD04MDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYzRiMA=%3D" alt="Volkswagen Golf in druga vozila iz uradne Volkswagen galerije" loading="lazy"></div><div class="car-body"><div class="car-top"><h3>Golf</h3><span class="year">Modelna linija</span></div><div class="spec">Kompaktni razred · Udobje · Vsakodnevna vožnja</div><div class="price-row"><span class="price">Po ponudbi</span><a class="details" href="https://www.volkswagen.si/" target="_blank" rel="noopener">VEČ INFO →</a></div></div></article>
+<article class="car"><div class="car-photo"><img src="https://assets.volkswagen.com/is/image/volkswagenag/Range-2024?Zml0PWNyb3AsMSZmbXQ9cG5nJndpZD04MDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYzRiMA=%3D" alt="Volkswagen Tiguan iz uradne Volkswagen galerije" loading="lazy"></div><div class="car-body"><div class="car-top"><h3>Tiguan</h3><span class="year">Modelna linija</span></div><div class="spec">SUV · Prostornost · Družinska uporabnost</div><div class="price-row"><span class="price">Po ponudbi</span><a class="details" href="https://www.volkswagen.si/" target="_blank" rel="noopener">VEČ INFO →</a></div></div></article>
+<article class="car"><div class="car-photo"><img src="https://assets.volkswagen.com/is/image/volkswagenag/home_web0703?Zml0PWNyb3AsMSZmbXQ9anBnJnFsdD03OSZ3aWQ9ODAwJmhlaT00NTAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjYwMA=%3D" alt="Volkswagen SUV modeli iz uradne Volkswagen galerije" loading="lazy"></div><div class="car-body"><div class="car-top"><h3>T-Roc</h3><span class="year">Modelna linija</span></div><div class="spec">Kompaktni SUV · Sodoben dizajn · Mestna vožnja</div><div class="price-row"><span class="price">Po ponudbi</span><a class="details" href="https://www.volkswagen.si/" target="_blank" rel="noopener">VEČ INFO →</a></div></div></article>
+</div></section>
+<section class="section wrap" id="o-projektu"><div class="about-grid"><div class="panel"><div class="tag">O spletni strani</div><h3>Volkswagen – več kot avto</h3><p>Stran je oblikovana kot predstavitvena avtomobilska spletna stran. Fotografije so iz uradnih Volkswagen galerij; za dejanske cene, zalogo in prodajne pogoje preveri uradno ponudbo.</p></div><div class="panel" id="risanje"><div class="tag">Šolski projekt · Canvas</div><h3>Logotip se nariše pred tabo</h3><p>Spodaj se izvirna pot iz priložene datoteke riše postopoma. Vsak odsek krivulje se izriše z JavaScript funkcijo <code>bezierCurveTo()</code>.</p><div class="canvas-wrap"><canvas id="logoCanvas" width="1080" height="757" aria-label="Animirano risanje znaka Volkswagen"></canvas></div><div class="animation-controls"><button class="btn" id="replay">Ponovi animacijo</button><span class="small" id="animationStatus" aria-live="polite">Animacija se začenja …</span></div></div></div></section>
+</main><footer>Volkswagen predstavitvena spletna stran · Šolski projekt HTML5, Canvas in SVG</footer>
+<script>
+const pathData="M 447.23,245.59 C 448.39,245.59 458.80,236.82 459.40,236.82 459.99,236.82 476.01,226.93 476.81,226.73 477.60,226.53 495.60,218.42 496.39,218.42 497.18,218.42 518.16,212.68 519.54,212.68 520.93,212.68 559.11,212.29 559.50,212.29 559.90,212.29 582.06,218.22 583.05,218.02 584.04,217.83 613.32,231.68 613.52,231.68 613.71,231.68 638.25,250.87 638.84,251.06 639.43,251.26 656.45,272.23 657.04,272.23 657.64,272.23 675.18,312.84 675.97,312.84 676.76,312.84 680.45,349.44 680.45,349.70 680.45,349.97 676.23,389.47 676.23,389.47 676.23,389.47 663.59,419.75 663.59,419.75 663.59,419.75 648.06,443.19 648.06,443.19 648.06,443.19 631.73,459.25 631.73,459.51 631.73,459.78 593.55,483.21 593.29,483.21 593.02,483.21 566.16,490.59 565.64,490.85 565.11,491.11 549.57,493.22 548.78,493.22 547.99,493.22 526.93,493.22 526.14,492.96 525.35,492.69 500.86,488.48 498.49,487.69 496.12,486.90 477.16,477.68 476.63,477.42 476.10,477.16 451.09,461.36 450.56,460.57 450.03,459.78 435.29,444.50 434.50,444.50 433.71,444.50 417.91,422.12 417.91,422.12 417.91,422.12 407.11,396.31 407.11,395.79 407.11,395.26 400.53,369.98 400.53,369.72 400.53,369.45 400.26,335.22 400.26,335.22 400.26,335.22 409.74,299.14 409.74,299.14 409.74,299.14 430.81,264.91 430.81,264.65 430.38,264.10 444.31,247.67 445.29,248.32M 434.76,284.13 C 431.99,282.09 472.44,238.52 478.21,242.79M 526.66,345.23 C 526.02,344.61 480.58,243.84 480.58,243.84M 528.24,346.28 C 527.98,346.28 555.63,346.81 555.63,346.28 555.63,345.75 601.45,242.53 601.45,242.53 601.45,242.53 616.20,251.48 616.72,251.74 617.25,252.01 633.57,267.54 633.84,267.54 634.10,267.54 645.69,283.34 645.95,283.34 646.21,283.34 628.05,321.00 628.05,321.00 628.05,321.00 580.91,414.75 580.91,414.75 580.91,414.75 553.52,356.55 553.52,356.55 553.52,356.55 527.19,356.55 527.19,356.55M 525.61,358.13 C 525.61,358.13 500.86,414.48 500.86,414.48 495.44,414.51 435.02,286.24 435.02,286.24M 500.86,232.52 C 502.10,229.92 532.44,224.64 536.14,225.67 536.64,223.91 580.99,230.39 580.12,232.52M 540.36,322.58 C 541.47,322.11 581.13,234.69 580.65,234.89M 500.33,234.89 C 500.33,234.89 538.48,320.81 538.78,320.74 539.04,320.74 500.33,234.89 500.33,234.89 Z M 422.12,309.94 C 422.12,310.47 497.43,460.30 497.43,460.30 497.43,460.30 501.91,461.62 502.17,461.62 502.44,461.62 540.36,379.99 540.36,379.72 540.36,379.46 576.43,459.78 576.96,459.78 577.49,459.78 583.54,460.04 583.54,460.04 583.54,460.04 658.85,310.47 658.85,310.47 658.85,310.47 662.80,322.84 663.07,322.84 663.33,322.84 665.96,336.01 665.96,336.80 665.96,337.59 666.75,359.18 666.75,359.18 666.75,359.18 665.17,374.72 664.91,375.25 664.65,375.77 657.54,402.63 657.54,402.63 657.54,402.63 644.63,424.23 644.63,424.23 644.63,424.23 628.31,442.92 628.31,442.92 628.31,442.92 613.30,455.30 613.04,455.30 612.77,455.30 596.45,465.57 596.45,465.57 596.45,465.57 572.22,475.05 571.96,475.05 571.69,475.05 551.15,478.47 550.89,478.47 550.63,478.47 525.35,477.95 525.08,477.95 524.82,477.95 499.28,472.15 499.28,472.15 499.28,472.15 475.58,460.83 475.58,460.83 475.58,460.83 451.61,441.34 451.61,441.34 451.61,441.34 436.60,424.75 436.60,424.75 436.60,424.75 424.49,403.42 424.23,402.63 423.96,401.84 416.06,375.77 416.06,375.77 416.06,375.77 413.17,344.44 413.96,343.65 413.45,341.99 418.14,312.37 420.01,313.63";
+const canvas=document.getElementById('logoCanvas');
+const ctx=canvas.getContext('2d');
+function parsePath(data){
+ const tokens=data.match(/[MCZ]|-?(?:\d*\.?\d+)(?:e[-+]?\d+)?/gi);
+ const items=[];let i=0,cmd=null,current={x:0,y:0};
+ while(i<tokens.length){
+  if(/[MCZ]/i.test(tokens[i]))cmd=tokens[i++];
+  if(cmd==='M'){current={x:+tokens[i++],y:+tokens[i++]};items.push({type:'M',p:current});cmd='C';}
+  else if(cmd==='C'){
+   const p1={x:+tokens[i++],y:+tokens[i++]},p2={x:+tokens[i++],y:+tokens[i++]},p3={x:+tokens[i++],y:+tokens[i++]};
+   items.push({type:'C',p0:current,p1,p2,p3});current=p3;
+  }else if(cmd==='Z'){items.push({type:'Z'});cmd=null;}
+  else{throw new Error('Nepodprt SVG ukaz: '+cmd);}
+ }
+ return items;
+}
+const segments=parsePath(pathData);
+function mix(a,b,t){return {x:a.x+(b.x-a.x)*t,y:a.y+(b.y-a.y)*t};}
+function partialCurve(s,t){
+ const a=mix(s.p0,s.p1,t),b=mix(s.p1,s.p2,t),c=mix(s.p2,s.p3,t);
+ const d=mix(a,b,t),e=mix(b,c,t),f=mix(d,e,t);
+ return {a,d,f};
+}
+let frame=null;
+function paint(progress){
+ ctx.clearRect(0,0,canvas.width,canvas.height);
+ ctx.save();
+ // Prilagodi originalne SVG koordinate na platno in jih centriraj.
+ ctx.translate(540,378);ctx.scale(2.05,2.05);ctx.translate(-540,-378);
+ ctx.beginPath();ctx.strokeStyle='#e8f4ff';ctx.lineWidth=7/2.05;ctx.lineCap='round';ctx.lineJoin='round';
+ const curveCount=segments.filter(s=>s.type==='C').length;
+ const target=progress*curveCount;let seen=0;
+ for(const s of segments){
+  if(s.type==='M'){ctx.moveTo(s.p.x,s.p.y);}
+  else if(s.type==='Z'){ctx.closePath();}
+  else{
+   if(seen<Math.floor(target)){ctx.bezierCurveTo(s.p1.x,s.p1.y,s.p2.x,s.p2.y,s.p3.x,s.p3.y);}
+   else if(seen<target){
+    const t=target-seen,part=partialCurve(s,t);
+    ctx.bezierCurveTo(part.a.x,part.a.y,part.d.x,part.d.y,part.f.x,part.f.y);
+    break;
+   }else{break;}
+   seen++;
+  }
+ }
+ ctx.shadowColor='rgba(105,169,255,.55)';ctx.shadowBlur=4;ctx.stroke();ctx.restore();
+}
+function playAnimation(){
+ if(frame)cancelAnimationFrame(frame);
+ const duration=5200,start=performance.now();
+ document.getElementById('animationStatus').textContent='Logotip se riše …';
+ function tick(now){
+  const p=Math.min(1,(now-start)/duration);
+  // Rahlo mehkejši začetek in konec animacije.
+  const eased=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+  paint(eased);
+  if(p<1)frame=requestAnimationFrame(tick);
+  else document.getElementById('animationStatus').textContent='Logotip je narisan.';
+ }
+ frame=requestAnimationFrame(tick);
+}
+document.getElementById('replay').addEventListener('click',playAnimation);
+playAnimation();
+</script></body></html>
