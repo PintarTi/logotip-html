@@ -50,6 +50,8 @@ Stran vključuje:
 ```
 
 ## Zagon projekta
+<img width="1919" height="1065" alt="image" src="https://github.com/user-attachments/assets/1963b8e6-62ec-4067-8437-73acc7f745f9" />
+
 
 1. Prenesite ali klonirajte repozitorij:
 
@@ -73,4 +75,4 @@ Animacija se začne samodejno ob nalaganju strani. Gumb **Ponovi animacijo** pon
 
 ## Avtor
 
-Študentski projekt — Volkswagen predstavitev.
+Tristan Pintar
